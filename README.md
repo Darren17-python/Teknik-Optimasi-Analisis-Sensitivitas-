@@ -1,5 +1,3 @@
-# Teknik-Optimasi-Analisis-Sensitivitas-
-
 # Kajian Kritis Model Linear Programming: Penjualan Toko Anggrek Plastik
 
 Implementasi komputasional untuk Ujian Akhir Semester mata kuliah **Teknik Optimasi**, Program Studi Sains Data, FMIPA, Universitas Negeri Surabaya.
